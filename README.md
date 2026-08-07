@@ -13,10 +13,8 @@ This repository contains a small Node.js project for testing the Restful Booker 
 Install dependencies and run the test suite:
 
 ```bash
-
 npm install
 npm test
-
 ```
 
 The suite exercises both success and error paths for the Restful Booker API.
